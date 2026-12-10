@@ -285,7 +285,7 @@ section{padding:clamp(72px,11vw,120px) 0 0}
       <dl class="info">
         <dt>会場</dt><dd>渋谷区文化総合センター大和田 練習室4<small>渋谷駅から徒歩5分　<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%96%87%E5%8C%96%E7%B7%8F%E5%90%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%A4%A7%E5%92%8C%E7%94%B0">地図をひらく</a></small></dd>
         <dt>参加費</dt><dd>2,000円<small>当日、現金またはPayPayでお支払いください</small></dd>
-        <dt>定員</dt><dd>6名<small>定員になり次第しめきり。3名以上で開催します</small></dd>
+        <dt>定員</dt><dd>6名<small>お申し込みが定員を超えたときは、調整のうえご連絡します。3名以上で開催します</small></dd>
         <dt>対象</dt><dd>女性の方<small>ヨガの経験は問いません。おひとりでの参加が前提の会です</small></dd>
         <dt>持ち物</dt><dd>動きやすい服装、ヨガマット、飲み物、羽織りもの・靴下<small>会場でのマットの貸し出しはありません。お持ちでない方は、申込のときにお知らせください</small></dd>
       </dl>
@@ -295,7 +295,7 @@ section{padding:clamp(72px,11vw,120px) 0 0}
         <p class="note js-note"></p>
       </div>
       <ul class="rules">
-        <li>しめきり：定員になり次第（最終は1月21日）</li>
+        <li>しめきり：1月21日（お申し込みが多いときは、それより前に締め切ることがあります）</li>
         <li>キャンセル：前日までに、受付の連絡への返信かLINEでお知らせください。キャンセル料はかかりません</li>
         <li>途中で抜けても、横になっていても大丈夫です</li>
         <li>写真撮影とSNSへの投稿は、ご遠慮ください</li>
@@ -380,7 +380,7 @@ footer a:hover{color:var(--glow)}
 {
   /* ここだけ書き換える：URLが決まったら "" の中に貼る */
   const FORM_URL = "https://forms.gle/QfhBMSuW8zBbURTd9";
-  const LINE_URL = "https://lin.ee/tYCSW7Z";
+  const LINE_URL = "https://lin.ee/wQIAyP9";
 
   const set = (sel, url, soon) => {
     for (const a of document.querySelectorAll(sel)) {
@@ -397,7 +397,7 @@ footer a:hover{color:var(--glow)}
   set('.js-line', LINE_URL, true);
   const note = document.querySelector('.js-note');
   if (note && (!FORM_URL || !LINE_URL)) note.textContent = '申込は12月上旬から受け付けます。Instagramでもお知らせします';
-  if (note && FORM_URL) note.textContent = 'フォームの送信後、2日以内に受付のご連絡をします';
+  if (note && FORM_URL) note.textContent = 'フォームの送信後、1週間以内にお席についてご連絡します';
 
   const top = document.getElementById('top');
   const onScroll = () => top.classList.toggle('on', scrollY > 10);
