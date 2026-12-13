@@ -242,22 +242,30 @@ section{padding:clamp(72px,11vw,120px) 0 0}
 </section>
 
 <style>
-.layers{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
-.layers span{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:999px;background:var(--bg2);font-size:16px}
-.layers i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.layers{list-style:none;margin:34px auto 0;padding:0;display:grid;gap:12px;max-width:560px;text-align:left}
+.layers li{display:grid;grid-template-columns:auto 4.2em minmax(0,1fr);gap:4px 14px;align-items:baseline;padding:18px 22px;background:var(--bg2);border-radius:16px}
+.layers li.now{outline:1.5px solid var(--c)}
+.layers i{width:11px;height:11px;border-radius:50%;background:var(--c);transform:translateY(-1px)}
+.layers b{font-weight:600;font-size:19px;color:var(--ink);white-space:nowrap}
+.layers span{color:var(--soft);font-size:15px;line-height:1.85}
+.layers em{font-style:normal;display:inline-block;margin-left:.6em;padding:0 .7em;border-radius:999px;font-size:12px;letter-spacing:.08em;color:#1E2733;background:var(--c);vertical-align:2px}
+.layers-note{margin:30px 0 0;color:var(--soft)}
+.layers-note b{color:var(--glow);font-weight:600}
+@media(max-width:480px){.layers li{grid-template-columns:auto minmax(0,1fr);padding:16px 18px}.layers span{grid-column:1/-1}}
 </style>
 <section>
   <div class="wrap" style="text-align:center">
     <img class="art" src="lantern.webp" alt="紺色の夜に灯る、ひとつの灯り" width="460" height="460" loading="lazy" style="width:min(100%,360px)">
     <h2>毎月ひとつ、<br>5つの層をめぐる</h2>
-    <p class="lead">ヨガ哲学では、人を外側から内側へ、5つの層で見ます。<br>毎月そのうちのひとつを手がかりに、問いを置きます。<br>どの月から参加しても大丈夫です。</p>
-    <div class="layers">
-      <span style="--c:#6FB3A8"><i></i>体</span>
-      <span style="--c:#7FA6D6"><i></i>呼吸</span>
-      <span style="--c:#D9A77A"><i></i>心</span>
-      <span style="--c:#E08F72"><i></i>判断</span>
-      <span style="--c:#F2D398"><i></i>本質</span>
-    </div>
+    <p class="lead">ヨガ哲学では、人を外側から内側へ、5つの層で見ます。<br>外側ほど触れやすく、内側ほど見えにくい。<br>だからスムリティでは、いつも体をほどくことから始めます。</p>
+    <ol class="layers">
+      <li class="now" style="--c:#6FB3A8"><i></i><b>体</b><span>いちばん触れやすくて、いちばん後回しにされる層。肩のコリや左右の違いに、ゆっくり気づきます<em>第1回</em></span></li>
+      <li style="--c:#7FA6D6"><i></i><b>呼吸</b><span>体と心をつなぐ層。息を長く吐くと、体は休む側へ切り替わっていきます</span></li>
+      <li style="--c:#D9A77A"><i></i><b>心</b><span>感情や五感がゆれる層。静かにしていると、押さえていた気持ちに気づく順番がきます</span></li>
+      <li style="--c:#E08F72"><i></i><b>判断</b><span>「〜すべき」を決めている、自分のものさしの層。そのものさしが、どこから来たのかを確かめます</span></li>
+      <li style="--c:#F2D398"><i></i><b>本質</b><span>理由のない、静かな満ち足りの層。外側がほどけたときに、ふっと現れます</span></li>
+    </ol>
+    <p class="layers-note">毎月そのうちのひとつを手がかりに、問いをひとつ置きます。<br>第1回は、いちばん外側の<b>「体」</b>から。<br>問いの言葉は、当日ヨガの前にお渡しします。<br>どの月から参加しても大丈夫です。</p>
   </div>
 </section>
 
