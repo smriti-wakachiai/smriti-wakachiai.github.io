@@ -280,6 +280,10 @@ section{padding:clamp(72px,11vw,120px) 0 0}
 .info small{display:block;color:var(--sub);font-size:14px}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:34px 0 8px}
 .cta .note{width:100%;text-align:center;color:var(--sub);font-size:14px;margin:0}
+.line-cta{margin:28px 0 0;padding:22px 14px;border:1px dashed var(--line);border-radius:16px;text-align:center}
+.line-cta p{margin:0 0 16px;font-size:15px;color:var(--soft);line-height:1.85;text-wrap:balance;overflow-wrap:anywhere}
+.line-cta .btn{max-width:100%;padding:0 20px;white-space:nowrap;letter-spacing:.04em;font-size:16px}
+.line-cta p small{display:block;color:var(--sub);font-size:13px;margin-top:4px}
 .rules{margin:30px 0 0;padding:22px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:8px;font-size:15px;color:var(--soft)}
 @media(max-width:480px){.info{grid-template-columns:1fr;gap:2px}.info dt{text-align:left;font-size:14px;margin-top:12px}}
 </style>
@@ -299,8 +303,11 @@ section{padding:clamp(72px,11vw,120px) 0 0}
       </dl>
       <div class="cta">
         <a class="btn main js-form" href="#">申込フォームへ</a>
-        <a class="btn js-line" href="#">LINEで友だち追加</a>
         <p class="note js-note"></p>
+      </div>
+      <div class="line-cta">
+        <p>まだ迷っている方は、<wbr>LINEで次回のお知らせだけ<wbr>受け取ることもできます。<small>お申し込みをしなくても、友だち追加だけで大丈夫です</small></p>
+        <a class="btn js-line" href="#">LINEで友だち追加</a>
       </div>
       <ul class="rules">
         <li>しめきり：1月21日（お申し込みが多いときは、それより前に締め切ることがあります）</li>
