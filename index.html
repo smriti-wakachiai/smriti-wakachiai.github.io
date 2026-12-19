@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -59,8 +60,8 @@ section{padding:clamp(72px,11vw,120px) 0 0}
 .top .links{display:flex;gap:18px;font-size:14px;overflow-x:auto;scrollbar-width:none}
 .top .links a{color:var(--sub);text-decoration:none;white-space:nowrap;padding:6px 0}
 .top .links a:hover{color:var(--ink)}
-@media(max-width:600px){.top .links{width:100%;gap:8px;justify-content:space-between;font-size:12.5px;letter-spacing:0}}
-@media(max-width:380px){.top .links{font-size:11.5px;gap:6px}}
+@media(max-width:600px){.top .links{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 8px;font-size:13px;letter-spacing:.02em;overflow:visible}.top .links a{text-align:center;padding:5px 0}}
+@media(max-width:340px){.top .links{font-size:12px;gap:2px 4px}}
 </style>
 <header class="top" id="top">
   <nav aria-label="サイト内の移動">
@@ -71,6 +72,7 @@ section{padding:clamp(72px,11vw,120px) 0 0}
       <a href="#next">次回の開催</a>
       <a href="#faq">よくある質問</a>
       <a href="#host">主宰</a>
+      <a href="#spread">型をひらく</a>
     </div>
   </nav>
 </header>
@@ -315,7 +317,7 @@ section{padding:clamp(72px,11vw,120px) 0 0}
         <li>しめきり：1月21日（お申し込みが多いときは、それより前に締め切ることがあります）</li>
         <li>キャンセル：前日までに、受付の連絡への返信かLINEでお知らせください。キャンセル料はかかりません</li>
         <li>途中で抜けても、横になっていても大丈夫です</li>
-        <li>写真撮影とSNSへの投稿は、ご遠慮ください</li>
+        <li>ヨガの前後に、ご自身やマット、会場の様子を撮っていただくのは大丈夫です。ほかの参加者が写る写真と、わかちあいの時間の撮影はご遠慮ください</li>
       </ul>
     </div>
   </div>
@@ -340,8 +342,25 @@ section{padding:clamp(72px,11vw,120px) 0 0}
     <details><summary>話した内容はどうなりますか？</summary><p>「ここで聞いたことは、持ち出さない」を全員のお約束にしています。運営側も、誰が何を話したかを記録しません。</p></details>
     <details><summary>毎回参加しないといけませんか？</summary><p>いいえ。毎回ひとつのテーマで完結するので、来られる月だけで大丈夫です。</p></details>
     <details><summary>カウンセリングのような場ですか？</summary><p>いいえ。治療やカウンセリングではなく、ヨガとわかちあいの時間です。専門的な支えが必要だと感じたときは、医療機関や専門家へのご相談をおすすめします。</p></details>
+    <details><summary>写真を撮ったり、SNSに投稿したりしてもいいですか？</summary><p>はい。ご自身やマット、会場の雰囲気、参加した感想などは、自由に投稿していただいて大丈夫です。ほかの参加者が写る写真、わかちあいの時間の撮影、ここで聞いた話やほかの方が書いたものの投稿は、ご遠慮ください。会の最後に、顔が写らない形で記念の写真を撮ることがあります。顔の写る写真は、撮りたい方だけで撮影し、投稿は写っている全員の了解をとってからお願いしています。</p></details>
     <details><summary>何かを勧められたりしませんか？</summary><p>会の中で、商品やサービスを勧めることはありません。</p></details>
     <details><summary>どんな人が進行しますか？</summary><p>主宰の紹介は、<a href="#host">こちら</a>をご覧ください。</p></details>
+  </div>
+</section>
+
+<style>
+.end{text-align:center;padding-bottom:40px}
+.end .q{font-size:clamp(20px,4.8vw,24px);font-weight:600;line-height:1.9;margin:0 0 34px}
+footer{margin-top:90px;padding:34px max(6vw,20px) 44px;border-top:1px solid var(--line);text-align:center;color:var(--sub);font-size:14px}
+footer nav{display:flex;justify-content:center;gap:24px;margin-bottom:14px;flex-wrap:wrap}
+footer a{color:var(--soft);text-decoration:none}
+footer a:hover{color:var(--glow)}
+</style>
+<section class="end">
+  <div class="wrap">
+    <img class="art" src="door.webp" alt="少しだけ開いた扉から、あたたかい灯りがこぼれている" width="460" height="460" loading="lazy" style="width:min(100%,320px)">
+    <p class="q">最近、自分のためだけに<br>使った時間、ありますか？</p>
+    <a class="btn main js-form" href="#next">第1回に申し込む</a>
   </div>
 </section>
 
@@ -372,6 +391,7 @@ section{padding:clamp(72px,11vw,120px) 0 0}
         <p>仕事や子育て、家のことに追われる毎日の中で、気づけば、本当は大切にしたかったものを後回しにしている。そんな自分に、なかなか気づけない人が、身近にもたくさんいます。</p>
         <p>ヨガで体がほどけたあとの静かな時間なら、後回しにしてきたものに、少しだけ目を向けられるかもしれない。そう思って、スムリティを始めました。</p>
         <p>その想いを胸に、スムリティでは進行役として、時間と場を預かります。</p>
+        <p>そして、この場を自分だけのものにせず、「型」として手渡していきたいと考えています。後回しにしてきたものに目を向けられる時間が、いろいろな町でひらかれていくように。</p>
       </div>
     </div>
     <div class="host">
@@ -393,20 +413,40 @@ section{padding:clamp(72px,11vw,120px) 0 0}
 </section>
 
 <style>
-.end{text-align:center;padding-bottom:40px}
-.end .q{font-size:clamp(20px,4.8vw,24px);font-weight:600;line-height:1.9;margin:0 0 34px}
-footer{margin-top:90px;padding:34px max(6vw,20px) 44px;border-top:1px solid var(--line);text-align:center;color:var(--sub);font-size:14px}
-footer nav{display:flex;justify-content:center;gap:24px;margin-bottom:14px;flex-wrap:wrap}
-footer a{color:var(--soft);text-decoration:none}
-footer a:hover{color:var(--glow)}
+.spread .lead{margin-bottom:34px}
+.ways{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ways li{padding:22px 24px;background:var(--bg2);border-radius:16px}
+.ways b{display:block;font-size:19px;font-weight:600;color:var(--glow);margin-bottom:4px;line-height:1.6}
+.ways span{display:block;font-size:15px;color:var(--soft);line-height:1.9}
+.keep{margin-top:34px;padding:26px 24px;border:1px solid var(--lamp);border-radius:16px}
+.keep p.t{margin:0 0 10px;font-size:16px;color:var(--lamp);letter-spacing:.1em}
+.keep ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:16px}
+.keep li{padding-left:1.4em;position:relative}
+.keep li::before{content:"";position:absolute;left:2px;top:.75em;width:8px;height:8px;border-radius:50%;background:var(--lamp)}
+.spread .note{margin:22px 0 0;text-align:center;color:var(--sub);font-size:14px}
 </style>
-<section class="end">
+<section class="spread" id="spread">
   <div class="wrap">
-    <img class="art" src="door.webp" alt="少しだけ開いた扉から、あたたかい灯りがこぼれている" width="460" height="460" loading="lazy" style="width:min(100%,320px)">
-    <p class="q">最近、自分のためだけに<br>使った時間、ありますか？</p>
-    <a class="btn main js-form" href="#next">第1回に申し込む</a>
+    <h2>スムリティを、<br>型として手渡す</h2>
+    <p class="lead">スムリティは、人ではなく型で守る会です。<br>同じ流れと3つのお約束を守れば、<br>誰が進行しても、どこで開いても、<br>同じ安心が生まれる。<br>そう考えて、この型をひらいていきます。</p>
+    <ul class="ways">
+      <li><b>型は、無償で手渡します</b><span>台本、3つのお約束、申込フォームのひな形を、そのまま使っていただけます。</span></li>
+      <li><b>名前は、独り占めしません</b><span>「スムリティ方式のヨガとわかちあい」として、開く人それぞれの名前で会を開けます。</span></li>
+      <li><b>進行役に、資格はいりません</b><span>いるのは、沈黙をこわがらずに待てることだけ。認定や試験はなく、経験を登録します。</span></li>
+    </ul>
+    <div class="keep">
+      <p class="t">どこで開いても、変えないこと</p>
+      <ul>
+        <li>3つのお約束を、毎回読み上げる</li>
+        <li>進行役は、自分の話をしない</li>
+        <li>定員は6名まで。場の中では、何も売らない</li>
+      </ul>
+    </div>
+    <p class="note">はじめは、主宰からお声がけした方に登録していただいています。</p>
   </div>
 </section>
+
+
 </main>
 
 <footer>
@@ -414,6 +454,7 @@ footer a:hover{color:var(--glow)}
     <a href="https://www.instagram.com/satoru.smriti/">Instagram</a>
     <a href="https://www.threads.com/@satoru.smriti">Threads</a>
     <a class="js-line" href="#">LINE</a>
+    <a href="#next">第1回のご案内</a>
   </nav>
   <div>© スムリティ　ヨガとわかちあいの会</div>
 </footer>
@@ -449,3 +490,5 @@ footer a:hover{color:var(--glow)}
 </script>
 </body>
 </html>
+
+</body></html>
