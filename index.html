@@ -1,4 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -71,6 +70,14 @@ section h2::after{content:"";display:block;width:150px;height:19px;margin:12px a
 .next::before{content:"";position:absolute;width:260px;height:240px;right:-90px;top:-80px;border-radius:58% 42% 55% 45%/48% 60% 40% 52%;background:radial-gradient(circle at 40% 60%,rgba(217,167,122,.14),transparent 68%);pointer-events:none}
 .next>*{position:relative}
 @media(max-width:600px){.twig{opacity:.4}.band::before,.band::after{height:28px}.band::before{top:-27px}.band::after{bottom:-27px}}
+</style>
+<style>
+/* 画面の端まで広がる、夜の場面 */
+section{overflow-x:clip}
+.scene{display:block;width:100vw;height:auto;max-width:none;margin:-20px 0 26px calc(50% - 50vw);aspect-ratio:10/9;object-fit:cover;-webkit-mask-image:linear-gradient(transparent 0,#000 20%,#000 82%,transparent 100%);mask-image:linear-gradient(transparent 0,#000 20%,#000 82%,transparent 100%)}
+@media(min-width:760px){.scene{width:min(100vw,980px);margin-left:calc(50% - min(50vw,490px));aspect-ratio:5/4;-webkit-mask-image:linear-gradient(transparent 0,#000 20%,#000 82%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(transparent 0,#000 20%,#000 82%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}}
+.scene.plain{-webkit-mask-image:none;mask-image:none;width:min(100%,560px);margin:0 auto 30px;aspect-ratio:auto}
+.scene.near{-webkit-mask-image:linear-gradient(transparent 0,#000 14%,#000 62%,transparent 98%),linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);mask-image:linear-gradient(transparent 0,#000 14%,#000 62%,transparent 98%),linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect;width:min(100vw,680px);margin-left:calc(50% - min(50vw,340px));aspect-ratio:5/4}
 </style>
 </head>
 <body>
@@ -186,7 +193,7 @@ section h2::after{content:"";display:block;width:150px;height:19px;margin:12px a
 </style>
 <section class="glow">
   <div class="wrap">
-    <img class="art" src="circle7.webp" alt="輪になって座る7人。それぞれの胸に小さな灯りがともっている" width="460" height="460" loading="lazy">
+    <img class="scene" src="scene-write.webp" alt="夜景の見える静かな部屋で、マットに座ってノートに書く女性" width="1250" height="1000" loading="lazy">
     <h2>問いを持って、<br>体と言葉で確かめる</h2>
     <p class="lead">2,000年続くヨガの教えを地図に、毎回ひとつ問いを置きます。<br>教えを知識で終わらせず、体と言葉で確かめていきます。</p>
     <div class="three">
@@ -205,7 +212,7 @@ section h2::after{content:"";display:block;width:150px;height:19px;margin:12px a
 </style>
 <section class="wa glow" id="wakachiai">
   <div class="wrap">
-    <img class="art" src="listen.webp" alt="向き合って座る二人。ひとりが話し、もうひとりが静かに聴いている" width="460" height="460" loading="lazy">
+    <img class="scene near" src="scene-share.webp" alt="ほどよく間をあけて座る三人。ひとりが言葉を探しながら話し、ふたりが静かに聴いている" width="1250" height="1000" loading="lazy">
     <h2>わかちあい、とは</h2>
     <div class="pair"><span>話す人は、話すだけ。</span><span class="hl">聴く人は、聴くだけ。</span></div>
     <p>言葉をはさまず、アドバイスも感想も返しません。<br>さえぎられないと、自分の言葉が、自分の耳に届きます。<br>ほかの人の話を聴いているうちに、「私だけじゃない」と、ふっと知る。</p>
@@ -283,7 +290,7 @@ section h2::after{content:"";display:block;width:150px;height:19px;margin:12px a
 </style>
 <section class="glow">
   <div class="wrap" style="text-align:center">
-    <img class="art" src="lantern.webp" alt="紺色の夜に灯る、ひとつの灯り" width="460" height="460" loading="lazy" style="width:min(100%,360px)">
+    <img class="scene plain" src="scene-layers.webp" alt="外側から、体、呼吸、心、判断、本質の5つの層が重なる図。いちばん内側に小さな灯りがともっている" width="1130" height="1025" loading="lazy">
     <h2>毎月ひとつ、<br>5つの層をめぐる</h2>
     <p class="lead">ヨガ哲学では、人を外側から内側へ、5つの層で見ます。<br>外側ほど触れやすく、内側ほど見えにくい。<br>だからスムリティでは、いつも体をほどくことから始めます。</p>
     <ol class="layers">
@@ -307,7 +314,7 @@ section h2::after{content:"";display:block;width:150px;height:19px;margin:12px a
 .info dd{margin:0;line-height:1.8}
 .info small{display:block;color:var(--sub);font-size:14px}
 .info .first{display:block;color:var(--glow);font-size:15px}
-.info .first b{font-weight:600;font-size:17px;margin-left:.2em}
+.info .first b{white-space:nowrap;font-weight:600;font-size:17px;margin-left:.2em}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:34px 0 8px}
 .cta .note{width:100%;text-align:center;color:var(--sub);font-size:14px;margin:0}
 .line-cta{margin:28px 0 0;padding:22px 14px;border:1px dashed var(--line);border-radius:16px;text-align:center}
@@ -325,7 +332,7 @@ section h2::after{content:"";display:block;width:150px;height:19px;margin:12px a
       <p class="date">2027年1月22日（金）</p>
       <p class="time">19:00〜20:30（18:45から受付）</p>
       <dl class="info">
-        <dt>会場</dt><dd>渋谷区文化総合センター大和田 練習室4<small>渋谷駅から徒歩5分　<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%96%87%E5%8C%96%E7%B7%8F%E5%90%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%A4%A7%E5%92%8C%E7%94%B0">地図をひらく</a></small></dd>
+        <dt>会場</dt><dd>渋谷区文化総合センター大和田 練習室4<small>渋谷駅から徒歩5分　<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%96%87%E5%8C%96%E7%B7%8F%E5%90%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E5%A4%A7%E5%92%8C%E7%94%B0">地図をひらく</a><br>このページの絵はイメージです。会場の様子とは異なります</small></dd>
         <dt>参加費</dt><dd>2,000円<span class="first">1月14日までのお申し込みで、早割<b>1,000円</b></span><small>当日、現金またはPayPayでお支払いください</small></dd>
         <dt>定員</dt><dd>6名<small>お申し込みが定員を超えたときは、調整のうえご連絡します。3名以上で開催します</small></dd>
         <dt>対象</dt><dd>女性の方<small>ヨガの経験は問いません。おひとりでの参加が前提の会です</small></dd>
@@ -384,7 +391,7 @@ footer a:hover{color:var(--glow)}
 </style>
 <section class="end">
   <div class="wrap">
-    <img class="art" src="door.webp" alt="少しだけ開いた扉から、あたたかい灯りがこぼれている" width="460" height="460" loading="lazy" style="width:min(100%,320px)">
+    <img class="scene" src="scene-door-night.webp" alt="少し開いた扉から、あたたかいヨガの部屋の灯りがこぼれている" width="1250" height="1000" loading="lazy">
     <p class="q">最近、自分のためだけに<br>使った時間、ありますか？</p>
     <a class="btn main js-form" href="#next">第1回に申し込む</a>
   </div>
@@ -525,5 +532,3 @@ footer a:hover{color:var(--glow)}
 </script>
 </body>
 </html>
-
-</body></html>
